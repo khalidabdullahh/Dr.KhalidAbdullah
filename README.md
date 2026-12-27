@@ -4,7 +4,7 @@ Papers, code, data and notes from my research. Each project has its own folder.
 
 I am an undergraduate in Computer Science and Engineering (B.Sc. Honours), National University, Bangladesh. I am interested in how collective behaviour emerges when many interacting parts move together without central control.
 
-[ORCID](https://orcid.org/0009-0006-8945-7593) · [Website](https://khalidslab.pages.dev) · [GitHub](https://github.com/khalidabdullahh)
+[ORCID](https://orcid.org/0009-0006-8945-7593) · [Website](https://khalidslab.pages.dev) · [GitHub](https://github.com/khalidabdullahh) · [CV](CV/)
 
 ---
 
