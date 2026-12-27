@@ -8,7 +8,17 @@ I am an undergraduate in Computer Science and Engineering (B.Sc. Honours), Natio
 
 ---
 
-## When Simple Correlation Is Enough
+## Research Interests
+
+- Emergent collective behaviour in multi-agent AI systems.
+- How network topology and communication limits affect coordination.
+- Information-theoretic measures for detecting transitions between disagreement and consensus.
+
+---
+
+## Research Papers
+
+### When Simple Correlation Is Enough
 
 **Eigen-Entropy, Market Temperature and Portfolio Allocation** · Preprint, December 2026 · Not peer-reviewed
 
@@ -16,18 +26,18 @@ I am an undergraduate in Computer Science and Engineering (B.Sc. Honours), Natio
 
 [Paper (PDF)](Eigen%20Entropy%20Allocation/When_Simple_Correlation_Is_Enough.pdf) · [Code and data (zip)](Eigen%20Entropy%20Allocation/paper_reproducibility.zip) · [Concept notes](Eigen%20Entropy%20Allocation/CONCEPTS.md) · [AI use](Eigen%20Entropy%20Allocation/AI_USAGE.md) · [References](Eigen%20Entropy%20Allocation/reference/)
 
-### The question
+#### The question
 
 Some portfolio models use a "temperature" to decide how cautious and diversified a portfolio should be. It is usually taken from external economic indices. Stocks also reveal something themselves: how closely they move together. So:
 
 1. Can temperatures built from market synchronisation (eigen-entropy) do better than external ones?
 2. Do complex eigen-entropy and network features tell us more than plain mean correlation?
 
-### Short answer
+#### Short answer
 
 No to the first. For the second, very little in this study.
 
-### Method
+#### Method
 
 - **Assets:** weekly S&P 500 and a 3-year Treasury proxy, 2001 to September 2026.
 - **Signals:** public eigen-entropy features of a 347-stock panel; mean correlation; three market states refitted yearly on past data.
@@ -35,7 +45,7 @@ No to the first. For the second, very little in this study.
 - **Testing:** one-week execution delay, 5 basis points cost, block bootstrap, placebo test.
 - **Two designs:** A uses mean and standard deviation. B uses mean and variance and was **added after seeing A**.
 
-### Results, January 2018 to September 2026
+#### Results, January 2018 to September 2026
 
 | Model | Sharpe (A) | Max drawdown (A) | Sharpe (B) | Max drawdown (B) |
 |---|---:|---:|---:|---:|
@@ -57,7 +67,7 @@ No to the first. For the second, very little in this study.
 
 The static 60/40 portfolio had a higher Sharpe ratio than the main internal and external models in this period. In 2008 to 2017 several dynamic rules did better than the static portfolios, so neither approach dominates.
 
-### Figures
+#### Figures
 
 **Temperatures over time**
 
@@ -71,7 +81,7 @@ The static 60/40 portfolio had a higher Sharpe ratio than the main internal and 
 
 ![Equity weights](Eigen%20Entropy%20Allocation/figures/fig_weights.png)
 
-### Reproduce
+#### Reproduce
 
 Download the zip, then:
 
@@ -86,7 +96,7 @@ python make_assets.py       # tables and figures
 
 Results are written to `out/`. Different library versions may change some numbers slightly.
 
-### Limitations
+#### Limitations
 
 - One equity index, a synthetic bond return and only two assets.
 - The stock panel contains only survivors.
@@ -94,13 +104,13 @@ Results are written to `out/`. Different library versions may change some number
 - Many variants are compared without multiple-testing correction.
 - The design was formed knowing published results for the same years.
 
-### Builds on
+#### Builds on
 
 - Nayar and Koneru (2026), [Thermodynamics of Asset Allocation](https://arxiv.org/abs/2612.41262)
 - Kailasam et al. (2026), [Market States in Eigen-Entropy Space](https://arxiv.org/abs/2612.41379), with [public code and data](https://github.com/AbbinavSK/classifying-market-states-in-phase-space)
 - Lakhani and Lakhani (2026), [Similar Returns, Similar Holdings?](https://arxiv.org/abs/2612.41277), related work
 
-### Cite
+#### Cite
 
 ```bibtex
 @misc{almarjan2026correlation,
